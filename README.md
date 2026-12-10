@@ -19,8 +19,18 @@ npm run dev
 - `npm run dev`: inicia el servidor de desarrollo.
 - `npm run build`: genera la versión estática en `dist/`.
 - `npm run preview`: muestra localmente la versión de producción.
+- `npm run deploy`: construye el proyecto y publica `dist/` en la rama `gh-pages`.
 
 Vite está configurado con `base: './'`, por lo que `dist/` puede desplegarse en una carpeta o subcarpeta de un hosting estático.
+
+## Despliegue en GitHub Pages
+
+1. Sube el proyecto a un repositorio de GitHub y asegúrate de que tenga configurado el remoto `origin`.
+2. Ejecuta `npm run deploy`. El script crea la versión de producción y la publica en la rama `gh-pages`.
+3. En el repositorio, abre **Settings → Pages** y elige **Deploy from a branch**, rama `gh-pages` y carpeta `/(root)`.
+4. GitHub mostrará la dirección pública de la página en esa misma sección.
+
+Después de cada cambio, vuelve a ejecutar `npm run deploy` para actualizar la web publicada.
 
 ## Estructura
 
