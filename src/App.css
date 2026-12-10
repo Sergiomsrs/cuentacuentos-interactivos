@@ -211,6 +211,18 @@ button { font: inherit; }
   outline-offset: 4px;
 }
 .controls > button:disabled { opacity: .35; cursor: default; }
+.pdf-error {
+  position: absolute;
+  z-index: 5;
+  right: 24px;
+  bottom: 78px;
+  left: 24px;
+  margin: 0;
+  color: #ffd2c9;
+  font-size: 12px;
+  text-align: center;
+  text-shadow: 0 1px 12px rgba(0, 0, 0, .6);
+}
 .controls > .next-button { color: #fff; }
 .controls > .fullscreen-button { font-size: 19px; }
 .button-label { display: none; }

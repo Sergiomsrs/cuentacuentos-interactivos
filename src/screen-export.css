@@ -1,4 +1,61 @@
 .screen-export { display: none; }
+.screen-export-source {
+  position: fixed;
+  z-index: -1;
+  top: 0;
+  left: -1200px;
+  display: block;
+  width: 1028px;
+  height: 768px;
+  overflow: hidden;
+  visibility: hidden;
+  pointer-events: none;
+}
+.screen-export-source .screen-export-source-page {
+  width: 1028px;
+  height: 768px;
+}
+.screen-export-source .story-header {
+  top: 41.12px;
+  right: 61.68px;
+  left: 61.68px;
+  align-items: center;
+}
+.screen-export-source .story-header h1 {
+  max-width: none;
+  font-size: 17px;
+}
+.screen-export-source .story-header span {
+  max-width: none;
+  font-size: 12px;
+  text-align: left;
+}
+.screen-export-source .narration {
+  right: 92.52px;
+  bottom: 115.2px;
+  left: 92.52px;
+  max-height: 538px;
+}
+.screen-export-source .scene-heading { margin-bottom: 15.36px; }
+.screen-export-source .scene-title {
+  margin-bottom: 15.36px;
+  font-size: 51.4px;
+}
+.screen-export-source #scene-text {
+  font-size: 17px;
+  line-height: 1.55;
+}
+.screen-export-source .interaction {
+  margin-top: 16px;
+  font-size: 14px;
+}
+.screen-export-source .controls {
+  bottom: 30.72px;
+  gap: 17.48px;
+}
+.screen-export-source .dance-card { margin-top: 20px; }
+.screen-export-source .dance-card ol { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
 .controls > .pdf-button {
   min-width: 34px;
   height: 30px;
@@ -16,6 +73,7 @@
 
 @media print {
   .landing { display: none !important; }
+  .screen-export-source { display: none !important; }
   html, body, #root {
     width: 1028px;
     height: auto;
@@ -36,9 +94,13 @@
     print-color-adjust: exact;
     -webkit-print-color-adjust: exact;
   }
+  .screen-export-page > img {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
   .screen-export-page:last-child {
     page-break-after: auto;
     break-after: auto;
   }
-  .screen-export-page .pdf-button { display: none !important; }
 }

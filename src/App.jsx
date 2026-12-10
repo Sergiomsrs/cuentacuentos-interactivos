@@ -17,7 +17,9 @@ function App() {
   const { current, showScene } = useStoryNavigation(storyImages, !showLanding)
   const { active: fullscreenActive, toggleFullscreen } = useFullscreen()
   const [printReady, setPrintReady] = useState(false)
+  const [printError, setPrintError] = useState(false)
   const handlePrintReady = useCallback(() => setPrintReady(true), [])
+  const handlePrintError = useCallback(() => setPrintError(true), [])
   const scene = story[current]
   const returnToLanding = () => {
     window.history.replaceState(null, '', `${window.location.pathname}${window.location.search}`)
@@ -46,10 +48,12 @@ function App() {
             onFullscreen={toggleFullscreen}
             onPdf={() => window.print()}
             pdfReady={printReady}
+            pdfError={printError}
           />
+          {printError && <p className="pdf-error" role="alert">No se pudo preparar el PDF. Recarga la página e inténtalo de nuevo.</p>}
         </main>
       )}
-      <ScreenExport onReady={handlePrintReady} />
+      <ScreenExport onReady={handlePrintReady} onError={handlePrintError} />
     </>
   )
 }
