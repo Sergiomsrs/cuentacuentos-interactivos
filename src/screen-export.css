@@ -1,4 +1,3 @@
-.screen-export { display: none; }
 .screen-export-source {
   position: fixed;
   z-index: -1;
@@ -73,7 +72,6 @@
 
 @media print {
   .landing { display: none !important; }
-  .screen-export-source { display: none !important; }
   html, body, #root {
     width: 1028px;
     height: auto;
@@ -83,8 +81,15 @@
   }
   body { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
   .live-story { display: none !important; }
-  .screen-export { display: block; }
-  .screen-export-page {
+  .screen-export-source {
+    position: static;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    visibility: visible;
+    pointer-events: auto;
+  }
+  .screen-export-source-page {
     position: relative;
     width: 1028px;
     height: 768px;
@@ -94,13 +99,9 @@
     print-color-adjust: exact;
     -webkit-print-color-adjust: exact;
   }
-  .screen-export-page > img {
-    display: block;
-    width: 100%;
-    height: 100%;
-  }
-  .screen-export-page:last-child {
+  .screen-export-source-page:last-child {
     page-break-after: auto;
     break-after: auto;
   }
+  .screen-export-source-page .pdf-button { display: none !important; }
 }
