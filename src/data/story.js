@@ -1,0 +1,43 @@
+export const story = [
+  {
+    title: 'El farolillo del taller',
+    image: './images/01.webp',
+    alt: 'Brisa, el zorrito de bufanda verde, enciende su farolillo dorado en un taller de invierno.',
+    duration: '40 segundos',
+    text: '¡Mirad qué tarde tan bonita ha llegado al bosque! Fuera caen copos de nieve suaves como plumas, y dentro de este taller de madera huele a pino fresco y a chimenea calentita. Aquí vive Brisa, un zorrito con una bufanda verde y un cascabel que hace ¡tilín, tilán! cada vez que da un salto. Hoy es un día muy especial porque Brisa ha sacado su tesoro favorito: el farolillo con forma de copo de nieve. Cuando se enciende, su luz dorada brilla como el sol de invierno y suena como una campanita alegre. ¿A que es precioso?',
+    interaction: 'Haced una pausa y escuchad el cascabel imaginario: ¡tilín, tilán!',
+  },
+  {
+    title: 'Las chispas traviesas',
+    image: './images/02.webp',
+    alt: 'Los duendecillos azules del viento vuelan alrededor de las chispas doradas del farolillo.',
+    duration: '45 segundos',
+    text: 'Brisa levantó el farolillo para comprobar que brillaba bien... ¡y de repente se abrió la ventana! ¡Fiuuu, fiuuu! Entraron dos duendecillos del viento, rápidos y revoltosos, dejando un caminito de escarcha azul. ¡Mirad cómo juegan! En vez de quedarse quietos, los duendecillos empezaron a hacer cosquillas a las chispas doradas del farolillo. ¡Zas, zas! Se llevaron las chispas bailando en remolinos por todo el taller. Brisa abrió mucho los ojos: ¡sin sus chispas doradas, el farolillo se estaba quedando apagado!',
+    interaction: 'Soplad suavemente o moved los dedos como el viento.',
+  },
+  {
+    title: 'Un amigo en el sendero',
+    image: './images/03.webp',
+    alt: 'Brisa encuentra a Pompón, el muñeco de nieve con gorro rojo, en un sendero nevado.',
+    duration: '45 segundos',
+    text: '—¡Vaya, por todos los copos! ¿Cómo voy a iluminar la fiesta del bosque si las chispas se han ido volando? —dijo Brisa rascándose la oreja. Salió corriendo por el sendero nevado entre abetos cargados de nieve, siguiendo un rastro de brillitos azules. A mitad del camino, ¡chocó casi sin querer con alguien muy redondito y muy frío! Era Pompón, un muñeco de nieve con su gorro rojo, sus manoplas de rayas y una cuchara de madera enorme.\n—¡Hola, Brisa! —dijo Pompón con voz alegre—. ¡Qué bien que vienes, justo estaba probando si la nieve sabe a helado de fresa! ¡Mmm, no, sabe a nieve! ¿Qué te pasa, amigo?',
+    interaction: '¿Qué creéis que podrían hacer Brisa y Pompón para encontrar las chispas?',
+  },
+  {
+    title: 'Un plan entre amigos',
+    image: './images/04.webp',
+    alt: 'Brisa, Pompón y Pippa construyen juntos un arco de hielo brillante en el bosque.',
+    duration: '50 segundos',
+    text: 'Brisa le contó lo ocurrido, y justo en ese momento bajó de un salto Pippa, la ardilla de su chaleco amarillo y su gorrito de bellota.\n—¡Yo los he visto! —exclamó Pippa—. Los duendecillos están escondidos cerca del claro, pero soplan tan fuerte que nos cuesta atrapar las chispas. ¡Tenemos que hacer un plan juntos!\nPompón sujetó las ramas más firmes, Pippa trepó y colocó los adornos de hielo brillantes y Brisa guio cada pieza con mucho cuidado. ¡Uno, dos y tres! Entre los tres levantaron un arco mágico de hielo y cristal que tintineaba suavemente con la brisa.',
+    interaction: '¡Ayudadles! Haced el gesto de martillar y luego tirad de una cuerda imaginaria.',
+  },
+  {
+    title: '¡La fiesta del bosque!',
+    image: './images/05.webp',
+    alt: 'Brisa, Pompón y Pippa celebran junto al farolillo encendido en el claro del bosque.',
+    duration: '45 segundos + baile',
+    text: 'Al pasar el aire por el arco de hielo, los duendecillos del viento se pusieron a reír a carcajadas y devolvieron todas las chispas doradas al farolillo de Brisa. ¡Pum, chas, brillibrí! El farolillo volvió a encenderse con más fuerza que nunca y las guirnaldas de luces iluminaron todo el claro del bosque.\nBrisa, Pompón y Pippa miraron hacia el frente, sonrieron de oreja a oreja y dijeron a la vez:\n—¡Chicos y chicas, la fiesta ya ha empezado! ¡Levantaos de vuestros sitios y venid a bailar con nosotros!',
+    interaction: '¡Bailemos juntos! La coreografía está aquí al lado.',
+    dance: true,
+  },
+]
